@@ -8,6 +8,26 @@ For paperwork (residence permit, visa, tax, etc.) you often must list **dates + 
 ### Input
 - `timeline.json` (Google Maps Timeline export). Keep private. Do **not** commit.
 
+### Export `timeline.json`
+
+Google may store Timeline on-device. Export from Google Maps mobile app.
+
+#### Android
+1. Open **Google Maps**
+2. Tap profile picture
+3. Open **Your Timeline**
+4. Open Timeline settings / menu
+5. Tap **Export Timeline data**
+6. Save file (usually `timeline.json` or archive containing it)
+
+#### iOS
+1. Open **Google Maps**
+2. Tap profile picture
+3. Open **Your Timeline**
+4. Settings / menu
+5. Tap **Export Timeline data**
+6. Save to Files app
+
 ### Quick start
 
 ```bash
