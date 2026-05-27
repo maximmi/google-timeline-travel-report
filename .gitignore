@@ -1,0 +1,11 @@
+timeline.json
+
+# cached boundaries
+countries.geojson
+poland.geojson
+
+# generated outputs
+outside_home_*.csv
+outside_home_*.md
+outside_poland_*.csv
+outside_poland_*.md
